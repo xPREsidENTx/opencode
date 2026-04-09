@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: aws-ec2-production-app
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
